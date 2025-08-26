@@ -1,0 +1,7 @@
+com\bourse\wealthwise\domain\services\PortfolioValuationServiceTest.class
+com\bourse\wealthwise\domain\services\BalanceActionServiceTest.class
+com\bourse\wealthwise\repository\SecurityRepositoryTest.class
+com\bourse\wealthwise\domain\services\CapitalRaiseServiceTest.class
+com\bourse\wealthwise\domain\services\PortfolioActionServiceTest.class
+com\bourse\wealthwise\domain\services\StockRightUsageServiceTest.class
+com\bourse\wealthwise\WealthWiseApplicationTests.class
