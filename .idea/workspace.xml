@@ -56,6 +56,7 @@
     "Maven.WealthWise [install].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
@@ -159,7 +160,7 @@
       <workItem from="1756216329942" duration="7777000" />
       <workItem from="1756286117372" duration="563000" />
       <workItem from="1756286749481" duration="26000" />
-      <workItem from="1756287177122" duration="1389000" />
+      <workItem from="1756287177122" duration="1714000" />
     </task>
     <servers />
   </component>
