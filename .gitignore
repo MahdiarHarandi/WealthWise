@@ -1,0 +1,30 @@
+# ---- Maven ----
+target/
+*.jar
+*.war
+*.original
+
+# ---- Compiled ----
+*.class
+
+# ---- IntelliJ IDEA ----
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ---- Eclipse / VS Code ----
+.classpath
+.project
+.settings/
+.vscode/
+
+# ---- Logs / OS ----
+*.log
+.DS_Store
+Thumbs.db
+
+# ---- Env / secrets ----
+.env
+*.env
